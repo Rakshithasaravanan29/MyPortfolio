@@ -37,7 +37,7 @@ technical skills and projects.
 
 ## Author
 
-Your Name
+Rakshitha K S
 
 ## Project Type
 
